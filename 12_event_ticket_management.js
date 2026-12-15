@@ -3,7 +3,7 @@ console.log("=================== 12. Event Ticket Management ===================
 console.log("");
 
 let ticketCategory = "Silver";
-let ticketQuantity = 3;
+let ticketQuantity = 5;
 let availableTickets = 100;
 let customerAge = 20;
 
@@ -12,11 +12,7 @@ let totalAmount = 0;
 let discount = 0;
 let finalAmount = 0;
 
-if (ticketQuantity <= 0) {
-
-    console.log("Invalid Ticket Quantity");
-
-} else if (ticketQuantity <= 5) {
+if (ticketQuantity > 5) {
 
     console.log("Maximum 5 Tickets Only Allowed");
 
