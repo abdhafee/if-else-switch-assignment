@@ -16,7 +16,7 @@ if (ticketQuantity <= 0) {
 
     console.log("Invalid Ticket Quantity");
 
-} else if (ticketQuantity > 5) {
+} else if (ticketQuantity <= 5) {
 
     console.log("Maximum 5 Tickets Only Allowed");
 
